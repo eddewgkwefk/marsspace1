@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1280px;
+    margin:  auto ;
+}
+.br{
+    border: 2px solid #DEDBDB;
+}
+.box1{
+    display: flex;
+  margin-left: 0px; /* logoni chapdan 50px o‘ngga suradi */
+  gap: 8px;
+}
+nav{
+    display: flex;
+    margin: 45px;
+    margin-left: 171px;
+margin-bottom: 48px;
+margin-right: 184px;
+justify-content: space-between;
+align-items: center;
+}
+.ortaqsm1{
+width: 650px;
+height: auto;
+border-width: 1px;
+border-radius: 50px;
+border: 1px solid #DEDBDB;
+margin: 46px;
+justify-self: center;
+}
+.stakan{
+    display: flex;
+    align-items: center;
+gap: 150px;
+}
+.box2{
+   margin-top: 66px;
+margin-left: 65px;
+margin-bottom: 127px;
+align-items: center;
+
+}
+.tons{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+width: 175px;
+height: 29px;
+color: #F0400F;
+}
+.box3{
+    display: flex;
+}
+.dor{
+    justify-self: center;
+    color: #0E0D5D;
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.oquvchiman{
+    width: 255px;
+height: 54px;
+border-radius: 15px;
+background-color: #FFFFFF;
+margin-left: 11px;
+text-align: center;
+align-content: center;
+
+}
+.yozuv1{
+    margin: 50px 0;
+    width: 533px;
+height: 70px;
+border-radius : 20px;
+background-color: #F5F5F5;
+justify-self: center;
+align-content: center;
+display: flex;
+align-items: center;
+gap: 75px;
+}
+.otaona{
+    color: #757575;
+}
+.id{
+    width: 533px;
+height: 70px;
+border-radius: 20px;
+border-width: 1px;
+background-color: #FAFAFA;
+border: 1px solid #75757530;
+color: #757575B2;
+align-content: center;
+margin: 50px 0;
+}
+.zx1{
+    margin-left: 41px;   
+}
+.zar{
+    margin: auto;
+    width: 530px;
+    height: auto;
+}
+.qrcode{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 17px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+.btn{
+    width: 202px;
+height: 67px;
+border-radius: 20px;
+font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+margin-top: 30px;
+margin-left: 350px;
+}
+.btn:hover{
+    background-color: #ff2600;
+    color: white;
+    
+}
